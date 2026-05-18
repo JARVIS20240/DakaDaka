@@ -397,19 +397,24 @@
 @media (max-width: 1024px) {
   .hero {
     flex-direction: column-reverse;
-  }
-
-  .heroLeft,
-  .heroRight {
-    flex: none;
-    width: 100%;
-    height: 50vh;
+    height: auto;
+    min-height: 100vh;
   }
 
   .heroLeft {
-    padding: 40px 24px;
+    flex: none;
+    width: 100%;
+    height: auto;
+    padding: 80px 24px;
     align-items: center;
     text-align: center;
+    justify-content: center;
+  }
+
+  .heroRight {
+    flex: none;
+    width: 100%;
+    height: 45vh;
   }
 
   .floatingImages {
@@ -432,6 +437,13 @@
 
   .parallaxImages {
     height: 400px;
+    width: 100%;
+    gap: 16px;
+  }
+
+  .imgWrapper1,
+  .imgWrapper2 {
+    transform: none !important; /* Completely disable vertical shifting to prevent overlapping button */
   }
 
   .menuImageContainer {

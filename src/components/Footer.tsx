@@ -35,8 +35,8 @@ export default function Footer() {
           <div className={styles.linksColumn}>
             <h3>Visit Us</h3>
             <p>10 Heddon St<br/>London W1B 4BX<br/>United Kingdom</p>
-            <p style={{ marginTop: '16px' }}><strong>Phone:</strong><br/>+44 20 4630 6435</p>
-            <p style={{ marginTop: '16px' }}><strong>Hours:</strong><br/>Tue - Sun: 12:00 PM - Late<br/>Mon: Closed</p>
+            <p><strong className={styles.highlight}>Phone:</strong><br/>+44 20 4630 6435</p>
+            <p><strong className={styles.highlight}>Hours:</strong><br/>Tue - Sun: 12:00 PM - Late<br/>Mon: Closed</p>
           </div>
         </div>
         

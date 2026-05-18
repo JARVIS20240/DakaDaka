@@ -25,7 +25,14 @@ export default function Header() {
   }, [pathname]);
 
   return (
-    <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
+    <>
+      {mobileMenuOpen && (
+        <div 
+          className={styles.backdrop} 
+          onClick={() => setMobileMenuOpen(false)} 
+        />
+      )}
+      <header className={`${styles.header} ${scrolled ? styles.scrolled : ""}`}>
       <div className={styles.container}>
         <div className={styles.logoWrapper}>
           <Link href="/" className={styles.logoContainer}>
@@ -57,5 +64,6 @@ export default function Header() {
         </button>
       </div>
     </header>
+    </>
   );
 }
