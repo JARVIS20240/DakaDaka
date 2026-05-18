@@ -1,0 +1,173 @@
+.blogPage {
+  padding-top: 100px;
+}
+
+.hero {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 11, 11, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.divider {
+  width: 60px;
+  height: 1px;
+  background-color: var(--primary);
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-family: var(--font-serif);
+}
+
+.heroSubtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--primary);
+  font-size: 20px;
+  max-width: 600px;
+}
+
+.gridSection {
+  padding: 100px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+
+.postCard {
+  transition: transform 0.3s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-5px);
+}
+
+.postLink {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.postMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dot {
+  color: var(--primary);
+}
+
+.arrowIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--foreground);
+  transition: all 0.3s ease;
+}
+
+.postCard:hover .arrowIcon {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #000;
+  transform: translate(5px, -5px);
+}
+
+.postTitle {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  color: var(--foreground);
+  margin-bottom: 32px;
+  line-height: 1.3;
+  transition: color 0.3s ease;
+}
+
+.postCard:hover .postTitle {
+  color: var(--primary);
+}
+
+.imageWrapper {
+  width: 100%;
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-top: auto;
+}
+
+.postImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.postCard:hover .postImage {
+  transform: scale(1.05);
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+  
+  .postTitle {
+    font-size: 24px;
+  }
+}

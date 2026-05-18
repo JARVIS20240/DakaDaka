@@ -1,0 +1,65 @@
+.legalPage {
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+
+.hero {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #080808;
+  border-bottom: 1px solid var(--card-border);
+  margin-bottom: 80px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-family: var(--font-serif);
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  padding: 60px;
+  border-radius: 12px;
+}
+
+.lastUpdated {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 40px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.content h2 {
+  font-size: 24px;
+  color: var(--primary);
+  margin-top: 40px;
+  margin-bottom: 16px;
+}
+
+.content h2:first-of-type {
+  margin-top: 0;
+}
+
+.content p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 40px;
+  }
+  
+  .content {
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,234 @@
+.reservationPage {
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+
+.hero {
+  position: relative;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url('https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  margin-bottom: -100px; /* Overlap the card with the hero */
+}
+
+.heroOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 11, 11, 0.7);
+  backdrop-filter: blur(5px);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 100px;
+}
+
+.titleWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.divider {
+  width: 60px;
+  height: 1px;
+  background-color: var(--primary);
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-family: var(--font-serif);
+}
+
+.heroSubtitle {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--primary);
+  font-size: 20px;
+  max-width: 600px;
+}
+
+.bookingCard {
+  position: relative;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #111111; /* Slightly lighter than background */
+  border: 1px solid var(--card-border);
+  overflow: hidden;
+  margin-bottom: 80px;
+}
+
+.formSection {
+  padding: 60px 40px;
+}
+
+.formSection h2 {
+  font-size: 36px;
+  font-family: var(--font-serif);
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.form .row:last-of-type {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.inputGroup input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--card-border);
+  padding: 8px 0;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  outline: none;
+  transition: border-color 0.3s;
+  font-size: 16px;
+}
+
+.inputGroup input::placeholder {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.inputGroup input:focus {
+  border-bottom-color: var(--primary);
+}
+
+.submitBtn {
+  background: var(--primary);
+  color: #000;
+  border: none;
+  padding: 16px;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: all 0.3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.submitBtn:hover {
+  background: var(--primary-hover);
+}
+
+.imageSection {
+  height: 100%;
+}
+
+.imageSection img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Info Grid */
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.infoCard {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-top: 2px solid var(--primary); /* Golden top border */
+  padding: 32px 24px;
+}
+
+.infoCard h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.infoCard p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-size: 18px;
+  font-family: var(--font-serif);
+}
+
+@media (max-width: 1024px) {
+  .bookingCard {
+    grid-template-columns: 1fr;
+  }
+  
+  .imageSection {
+    display: none;
+  }
+  
+  .infoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .formSection {
+    padding: 40px 20px;
+  }
+  
+  .row, .form .row:last-of-type {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+}
